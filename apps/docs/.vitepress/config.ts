@@ -1,7 +1,7 @@
 import { fileURLToPath, URL } from "node:url";
 import { defineConfig } from "vitepress";
 
-export default defineConfig({
+export default ({ command }) => defineConfig({
   title: "@alexander499/ui",
   description: "A Vue UI Library",
   themeConfig: {
@@ -47,7 +47,7 @@ export default defineConfig({
   },
   vite: {
     resolve: {
-      alias: [
+      alias: command === "serve" ? [
         {
           find: /^@alexander499\/ui$/,
           replacement: fileURLToPath(new URL("../../../packages/ui/src/index.ts", import.meta.url))
@@ -56,7 +56,7 @@ export default defineConfig({
           find: /^@\//,
           replacement: fileURLToPath(new URL("../../../packages/ui/src/", import.meta.url))
         }
-      ],
+      ] : [],
       dedupe: ["vue"]
     }
   }

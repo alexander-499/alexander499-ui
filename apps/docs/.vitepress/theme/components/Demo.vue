@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, provide, shallowRef, useTemplateRef } from "vue";
 import { teleportTargetKey } from "@alexander499/ui";
+import "@alexander499/ui/style.css";
+import uiCss from "@alexander499/ui/style.css?inline";
 
 defineProps<{
   column?: boolean;
@@ -18,12 +20,15 @@ onMounted(() => {
   shadow.append(uiStyle);
 
   function syncStyles() {
-    const css = Array.from(document.head.querySelectorAll<HTMLStyleElement>("style[data-vite-dev-id]"))
-      .filter(style => style.dataset.viteDevId ?.replaceAll("\\", "/") .includes("/packages/ui/src/"))
-      .map(style => style.textContent)
-      .join("\n");
+    const css = import.meta.env.DEV
+      ? Array.from(document.head.querySelectorAll<HTMLStyleElement>("style[data-vite-dev-id]"))
+        .filter(style => style.dataset.viteDevId?.replaceAll("\\", "/").includes("/packages/ui/src/"))
+        .map(style => style.textContent)
+        .join("\n")
+      : uiCss;
 
-    if (uiStyle.textContent !== css) uiStyle.textContent = css;
+    uiStyle.textContent = css;
+    console.log("Injected Shadow DOM CSS:", uiStyle.textContent.length);
   }
 
   syncStyles();
