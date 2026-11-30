@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "pnpm build:ui && pnpm build:docs"
+    "build": "pnpm build:ui && pnpm build:docs",
+    "build:ui": "pnpm --filter @alexander499/ui build",
+    "build:docs": "pnpm --filter docs build"
   },
   "private": true,
   "keywords": [],
