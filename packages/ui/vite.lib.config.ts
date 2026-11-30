@@ -21,7 +21,7 @@ export default defineConfig({
       cssFileName: "style"
     },
     rolldownOptions: {
-      external: ["vue"]
+      external: ["vue", "vue-router", "@floating-ui/vue", "@lucide/vue", "@vueuse/core"]
     },
     outDir: "dist"
   },

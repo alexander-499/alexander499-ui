@@ -33,8 +33,7 @@
   "dependencies": {
     "@floating-ui/vue": "^2.0.1",
     "@lucide/vue": "^1.64.0",
-    "@vueuse/core": "^15.0.0",
-    "vue-router": "^5.4.0"
+    "@vueuse/core": "^15.0.0"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.5",
@@ -50,7 +49,11 @@
     "vue-tsc": "^3.3.11"
   },
   "peerDependencies": {
-    "vue": "^3.5.0"
+    "vue": "^3.5.0",
+    "vue-router": "^5.4.0"
+  },
+  "peerDependenciesMeta": {
+    "vue-router": { "optional": true }
   },
   "engines": {
     "node": "^22.18.0 || >=24.12.0"
