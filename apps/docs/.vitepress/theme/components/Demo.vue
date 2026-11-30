@@ -28,7 +28,6 @@ onMounted(() => {
       : uiCss;
 
     uiStyle.textContent = css;
-    console.log("Injected Shadow DOM CSS:", uiStyle.textContent.length);
   }
 
   syncStyles();
