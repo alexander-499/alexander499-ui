@@ -34,7 +34,7 @@ export default defineConfig({
           { text: "Popover", link: "/components/floating/popover" },
           { text: "Menu", link: "/components/floating/menu" },
           { text: "Notification", link: "/components/floating/notification" },
-          { text: "NotificationGroup", link: "/components/floating/notification-group" }
+          { text: "Notification Group", link: "/components/floating/notification-group" }
         ]}
       ]}
     ],
