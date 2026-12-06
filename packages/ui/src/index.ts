@@ -2,6 +2,7 @@ export { default as Button } from "@/components/ui/Button.vue";
 export { default as Slider } from "@/components/ui/Slider.vue";
 export { default as Toggle } from "@/components/ui/Toggle.vue";
 export { default as Checkbox } from "@/components/ui/Checkbox.vue";
+export { default as RadioGroup } from "@/components/ui/RadioGroup.vue";
 export { default as SegmentedControl } from "@/components/ui/SegmentedControl.vue";
 export { default as ToggleButton } from "@/components/ui/ToggleButton.vue";
 export { default as ToggleGroup } from "@/components/ui/ToggleGroup.vue";

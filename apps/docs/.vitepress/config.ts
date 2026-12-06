@@ -19,6 +19,7 @@ export default ({ command }) => defineConfig({
           { text: "Slider", link: "/components/general/slider" },
           { text: "Toggle", link: "/components/general/toggle" },
           { text: "Checkbox", link: "/components/general/checkbox" },
+          { text: "Radio Group", link: "/components/general/radio-group" },
           { text: "Segmented Control", link: "/components/general/segmented-control" },
           { text: "Toggle Button", link: "/components/general/toggle-button" },
           { text: "Toggle Group", link: "/components/general/toggle-group" },
