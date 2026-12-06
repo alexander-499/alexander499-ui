@@ -3,6 +3,11 @@
   "version": "1.1.0",
   "private": false,
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexander-499/alexander499-ui",
+    "directory": "packages/ui"
+  },
   "files": [
     "dist"
   ],

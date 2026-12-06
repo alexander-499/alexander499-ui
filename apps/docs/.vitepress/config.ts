@@ -43,7 +43,8 @@ export default ({ command }) => defineConfig({
       level: [2, 3]
     },
     socialLinks: [
-      { icon: "github", link: "https://github.com/alexander-499/alexander499-ui" }
+      { icon: "github", link: "https://github.com/alexander-499/alexander499-ui" },
+      { icon: "npm", link: "https://www.npmjs.com/package/@alexander499/ui" }
     ]
   },
   vite: {
