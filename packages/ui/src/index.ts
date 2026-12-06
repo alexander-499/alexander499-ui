@@ -3,6 +3,8 @@ export { default as Slider } from "@/components/ui/Slider.vue";
 export { default as Toggle } from "@/components/ui/Toggle.vue";
 export { default as Checkbox } from "@/components/ui/Checkbox.vue";
 export { default as SegmentedControl } from "@/components/ui/SegmentedControl.vue";
+export { default as ToggleButton } from "@/components/ui/ToggleButton.vue";
+export { default as ToggleGroup } from "@/components/ui/ToggleGroup.vue";
 export { default as Stepper } from "@/components/ui/Stepper.vue";
 export { default as PageControl } from "@/components/ui/PageControl.vue";
 export { default as Icon } from "@/components/ui/Icon.vue";

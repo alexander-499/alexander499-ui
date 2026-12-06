@@ -20,6 +20,8 @@ export default ({ command }) => defineConfig({
           { text: "Toggle", link: "/components/general/toggle" },
           { text: "Checkbox", link: "/components/general/checkbox" },
           { text: "Segmented Control", link: "/components/general/segmented-control" },
+          { text: "Toggle Button", link: "/components/general/toggle-button" },
+          { text: "Toggle Group", link: "/components/general/toggle-group" },
           { text: "Stepper", link: "/components/general/stepper" },
           { text: "Page Control", link: "/components/general/page-control" },
           { text: "Icon", link: "/components/general/icon" }
