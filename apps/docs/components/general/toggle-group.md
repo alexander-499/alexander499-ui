@@ -1,14 +1,15 @@
 <script setup lang="ts">
-  import { ref } from "vue";
 import { ToggleGroup } from "@alexander499/ui";
-
-const myRef = ref([]);
 </script>
 
 # Toggle Group
 
 <Demo>
-  <ToggleGroup v-model="myRef" :options="'abcdefghijklmnopqrstuvwxyz'.split('')"/>
+  <ToggleGroup :options="'abcdefghijklmnopqrstuvwxyz'.split('')"/>
+</Demo>
+
+<Demo>
+  <ToggleGroup :options="'12345'.split('')" disabled/>
 </Demo>
 
 ## API Reference
@@ -17,13 +18,8 @@ const myRef = ref([]);
 
 | Prop         | Type                   | Default    |
 | ------------ | ---------------------- | ---------- |
+| `modelValue` | `string[]`             | -          |
+| `options`    | `string[]`             | -          |
 | `appearance` | `"text" \| "bordered"` | `bordered` |
 | `size`       | `"small" \| "medium"`  | `medium`   |
 | `disabled`   | `boolean`              | -          |
-
-### CSS Variables
-
-| Variable                     | Type      |
-| ---------------------------- | --------- |
-| `--toggle-button-color`      | `<color>` |
-| `--toggle-button-color-text` | `<color>` |

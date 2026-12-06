@@ -30,6 +30,7 @@ import { ToggleButton, Icon } from "@alexander499/ui";
 
 | Prop         | Type                   | Default    |
 | ------------ | ---------------------- | ---------- |
+| `modelValue` | `boolean`              | -          |
 | `appearance` | `"text" \| "bordered"` | `bordered` |
 | `size`       | `"small" \| "medium"`  | `medium`   |
 | `disabled`   | `boolean`              | -          |
