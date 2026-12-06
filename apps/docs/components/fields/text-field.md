@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { TextField, Icon } from "@alexander499/ui";
+import { TextField } from "@alexander499/ui";
 </script>
 
 # Text Field
@@ -24,7 +24,7 @@ A control that displays an editable text interface.
 
 | Prop           | Type                                                | Default |
 | -------------- | --------------------------------------------------- | ------- |
-| `modelValue`   | `text`                                              | -       |
+| `modelValue`   | `string`                                            | -       |
 | `type`         | `"text" \| "email" \| "password" \| "tel" \| "url"` | -       |
 | `autocomplete` | `string`                                            | -       |
 | `placeholder`  | `string`                                            | -       |

@@ -11,6 +11,7 @@ export { default as Icon } from "@/components/ui/Icon.vue";
 export { default as TextField } from "@/components/ui/fields/TextField.vue";
 export { default as NumberField } from "@/components/ui/fields/NumberField.vue";
 export { default as SearchField } from "@/components/ui/fields/SearchField.vue";
+export { default as TokenField } from "@/components/ui/fields/TokenField.vue";
 
 // Floating
 export { default as Dialog } from "@/components/ui/floating/Dialog.vue";

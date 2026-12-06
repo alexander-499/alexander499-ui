@@ -7,8 +7,14 @@ withDefaults(defineProps<{
   placeholder?: string;
   disabled?: boolean;
 }>(), {
-  type: "text"
+  type: "text",
+  autocomplete: "off"
 });
+
+const emit = defineEmits<{
+  keydown: [event: KeyboardEvent];
+  blur: [event: FocusEvent];
+}>();
 
 const model = defineModel<T>();
 const id = useId();
@@ -19,6 +25,7 @@ const id = useId();
     <div v-if="$slots.start" class="start">
       <slot name="start"/>
     </div>
+    <slot/>
     <input
       v-model="model"
       :id="$attrs.id as string ?? id"
@@ -26,6 +33,8 @@ const id = useId();
       :placeholder
       :autocomplete
       :disabled
+      @keydown="emit('keydown', $event)"
+      @blur="emit('blur', $event)"
     >
     <div v-if="$slots.end" class="end">
       <slot name="end"/>
@@ -36,7 +45,6 @@ const id = useId();
 <style scoped>
 .field {
   width: 16rem;
-  position: relative;
   display: flex;
   align-items: center;
   gap: 0.25rem;

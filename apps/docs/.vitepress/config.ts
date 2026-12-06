@@ -27,7 +27,8 @@ export default ({ command }) => defineConfig({
         { text: "Fields", items: [
           { text: "Text Field", link: "/components/fields/text-field" },
           { text: "Number Field", link: "/components/fields/number-field" },
-          { text: "Search Field", link: "/components/fields/search-field" }
+          { text: "Search Field", link: "/components/fields/search-field" },
+          { text: "Token Field", link: "/components/fields/token-field" }
         ]},
         { text: "Floating", items: [
           { text: "Dialog", link: "/components/floating/dialog" },
