@@ -59,7 +59,7 @@ function handleBackspace() {
 
 <style scoped>
 .token-field {
-  width: 259px;
+  min-height: 2.625rem;
   flex-wrap: wrap;
   border-radius: 21px;
   padding: 0.5rem;

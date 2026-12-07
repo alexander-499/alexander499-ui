@@ -21,5 +21,5 @@ import { ToggleGroup } from "@alexander499/ui";
 | `modelValue` | `string[]`             | -          |
 | `options`    | `string[]`             | -          |
 | `appearance` | `"text" \| "bordered"` | `bordered` |
-| `size`       | `"small" \| "medium"`  | `medium`   |
+| `size`       | `"small" \| "medium"`  | `small`    |
 | `disabled`   | `boolean`              | -          |
