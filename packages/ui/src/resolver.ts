@@ -5,13 +5,19 @@ const components = new Set([
   "Slider",
   "Toggle",
   "Checkbox",
+  "RadioGroup",
   "SegmentedControl",
+  "ToggleButton",
+  "ToggleGroup",
   "Stepper",
   "PageControl",
   "Icon",
+
   "TextField",
   "NumberField",
   "SearchField",
+  "TokenField",
+
   "Dialog",
   "Popover"
 ]);
