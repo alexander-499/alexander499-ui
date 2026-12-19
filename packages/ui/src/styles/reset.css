@@ -2,8 +2,12 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  scroll-behavior: smooth;
 }
 
-button, input { font: inherit; }
-img { max-width: 100%; }
+button, input, select, textarea { font: inherit; }
+
+/* TODO Use CSS @mixin or @macro once browser support is high enough */
+:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-outline-offset);
+}

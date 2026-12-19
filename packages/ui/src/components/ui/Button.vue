@@ -50,7 +50,6 @@ const Slot: FunctionalComponent = () => (slots.default?.() ?? [])
   gap: 0.25rem;
   color: var(--color-text-secondary);
   font-size: 1rem;
-  font-family: var(--font-family-base);
   text-decoration: none;
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--border-radius-round);

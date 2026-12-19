@@ -29,5 +29,4 @@ export { useUI } from "@/composables/useUI";
 export { teleportTargetKey } from "@/composables/useTeleportTarget";
 
 import "@/styles/reset.css";
-import "@/styles/general.css";
 import "@/styles/variables.css";

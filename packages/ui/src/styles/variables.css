@@ -16,14 +16,8 @@
 
   --color-accent-red: crimson;
   --color-accent-yellow: #fc3;
-  --color-accent-gold: goldenrod;
   --color-accent-green: #30d158;
   --color-accent-blue: #0091ff;
-  --color-accent-indigo: #4f46e5;
-  --color-accent-purple: blueviolet;
-
-  --font-family-base: Inter, Roboto, Tahoma, Geneva, Verdana, "Segoe UI", sans-serif;
-  --font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --border-radius-round: 1000px;
   --z-index-floating: 1000;
