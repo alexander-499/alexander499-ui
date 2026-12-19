@@ -1,5 +1,5 @@
 <script setup lang="ts" generic="T extends string | number">
-import { useId } from "vue";
+import { useId, useTemplateRef } from "vue";
 
 withDefaults(defineProps<{
   type?: "text" | "email" | "password" | "tel" | "url" | "number" | "search";
@@ -18,16 +18,19 @@ const emit = defineEmits<{
 
 const model = defineModel<T>();
 const id = useId();
+
+const inputEl = useTemplateRef("input");
 </script>
 
 <template>
-  <div class="field">
+  <div class="field" @mousedown.self.prevent="inputEl?.focus()">
     <div v-if="$slots.start" class="start">
       <slot name="start"/>
     </div>
     <slot/>
     <input
       v-model="model"
+      ref="input"
       :id="$attrs.id as string ?? id"
       :type
       :placeholder
@@ -73,7 +76,6 @@ const id = useId();
     flex: 1;
     background-color: transparent;
     font-size: 1rem;
-    font-family: var(--font-family-base);
     border: none;
     user-select: none;
 
