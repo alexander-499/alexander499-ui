@@ -4,6 +4,7 @@ import Button from "@/components/ui/Button.vue";
 import Icon from "@/components/ui/Icon.vue";
 
 withDefaults(defineProps<{
+  maxlength?: number;
   autocomplete?: string;
   placeholder?: string;
   disabled?: boolean;
@@ -15,7 +16,7 @@ const model = defineModel<string>();
 </script>
 
 <template>
-  <Field v-model="model" class="search-field" type="search" :autocomplete :placeholder :disabled>
+  <Field v-model="model" class="search-field" type="search" :maxlength :autocomplete :placeholder :disabled>
     <template #start>
       <Icon name="search"/>
       <slot name="start"/>

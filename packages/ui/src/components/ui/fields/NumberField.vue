@@ -18,7 +18,7 @@ const model = defineModel<number>();
 </script>
 
 <template>
-  <Field v-model.number="model" class="number-field" type="number" :autocomplete :placeholder :disabled>
+  <Field v-model.number="model" class="number-field" type="number" :min :max :step :autocomplete :placeholder :disabled>
     <template v-if="$slots.start" #start>
       <slot name="start"/>
     </template>

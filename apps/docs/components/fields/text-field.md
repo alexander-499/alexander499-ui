@@ -26,6 +26,7 @@ A control that displays an editable text interface.
 | -------------- | --------------------------------------------------- | ------- |
 | `modelValue`   | `string`                                            | -       |
 | `type`         | `"text" \| "email" \| "password" \| "tel" \| "url"` | -       |
+| `maxlength`    | `number`                                            | -       |
 | `autocomplete` | `string`                                            | -       |
 | `placeholder`  | `string`                                            | -       |
 | `disabled`     | `boolean`                                           | -       |

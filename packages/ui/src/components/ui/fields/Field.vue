@@ -3,6 +3,10 @@ import { useId, useTemplateRef } from "vue";
 
 withDefaults(defineProps<{
   type?: "text" | "email" | "password" | "tel" | "url" | "number" | "search";
+  maxlength?: number;
+  min?: number;
+  max?: number;
+  step?: number;
   autocomplete?: string;
   placeholder?: string;
   disabled?: boolean;
@@ -33,6 +37,10 @@ const inputEl = useTemplateRef("input");
       ref="input"
       :id="$attrs.id as string ?? id"
       :type
+      :maxlength
+      :min
+      :max
+      :step
       :placeholder
       :autocomplete
       :disabled
@@ -47,7 +55,7 @@ const inputEl = useTemplateRef("input");
 
 <style scoped>
 .field {
-  width: 16rem;
+  width: 100%;
   display: flex;
   align-items: center;
   gap: 0.25rem;

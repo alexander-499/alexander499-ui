@@ -18,6 +18,7 @@ A control that displays an editable text interface representing a search query.
 | Prop           | Type      | Default |
 | -------------- | --------- | ------- |
 | `modelValue`   | `string`  | -       |
+| `maxlength`    | `number`  | -       |
 | `autocomplete` | `string`  | -       |
 | `placeholder`  | `string`  | -       |
 | `disabled`     | `boolean` | -       |

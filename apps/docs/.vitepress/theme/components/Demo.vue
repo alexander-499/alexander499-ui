@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, provide, shallowRef, useTemplateRef } from "vue";
 import { teleportTargetKey } from "@alexander499/ui";
-import "@alexander499/ui/style.css";
 import uiCss from "@alexander499/ui/style.css?inline";
 
 defineProps<{
