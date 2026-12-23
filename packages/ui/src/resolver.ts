@@ -25,6 +25,6 @@ const components = new Set([
 export default function UIResolver(): ComponentResolver {
   return name => {
     if (!components.has(name)) return null;
-    return { name, from: "@alexander499/ui" };
+    return { name, from: "@alexander499/ui", sideEffects: "@alexander499/ui/style.css" };
   };
 }
