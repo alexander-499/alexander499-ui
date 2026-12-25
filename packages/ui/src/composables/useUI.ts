@@ -2,7 +2,7 @@ import { onMounted, onUnmounted, shallowRef } from "vue";
 import type { VirtualElement } from "@floating-ui/vue";
 import type { NotificationType } from "@/components/ui/floating/Notification.vue";
 import { toKebabCase } from "@/utils";
-import type { MenuAnchor, MenuItems, MenuSource } from "@/types/menu";
+import type { MenuAnchor, MenuItems, MenuSource } from "@/types";
 
 // Dialog, Popover
 export type PopoverAnchor = Element | Event;

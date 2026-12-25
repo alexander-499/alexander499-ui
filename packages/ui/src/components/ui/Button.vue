@@ -53,7 +53,7 @@ const Slot: FunctionalComponent = () => (slots.default?.() ?? [])
   text-decoration: none;
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--border-radius-round);
-  cursor: pointer;  
+  cursor: pointer;
   user-select: none;
   transition: color 200ms, background-color 200ms, scale 200ms;
 

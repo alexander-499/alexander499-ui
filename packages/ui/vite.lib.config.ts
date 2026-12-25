@@ -10,6 +10,7 @@ export default defineConfig({
       tsconfigPath: "./tsconfig.json",
       entryRoot: "src",
       include: ["src/**/*"],
+      processor: "vue",
       cleanVueFileName: true
     })
   ],

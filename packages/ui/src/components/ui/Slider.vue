@@ -43,7 +43,7 @@ const tickList = computed(() => {
 
 <style scoped>
 .slider {
-  width: 16rem;
+  width: 100%;
   position: relative;
   display: flex;
   align-items: center;

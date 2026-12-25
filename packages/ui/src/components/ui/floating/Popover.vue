@@ -4,6 +4,7 @@ import { onClickOutside, onKeyStroke } from "@vueuse/core";
 import { arrow, autoUpdate, flip, offset, shift, useFloating } from "@floating-ui/vue";
 import { registerUIComponent, useUIRegistration, type PopoverAnchor } from "@/composables/useUI";
 import { useTeleportTarget } from "@/composables/useTeleportTarget";
+import { toKebabCase } from "@/utils";
 
 defineOptions({ inheritAttrs: false });
 
@@ -60,7 +61,7 @@ onKeyStroke("Escape", e => {
 <template>
   <Teleport :to="teleportTarget">
     <Transition>
-      <div v-if="open" ref="popover" class="popover" :class="placement" :style="floatingStyles" :="$attrs">
+      <div v-if="open" ref="popover" class="popover" :class="[toKebabCase(id), placement]" :style="floatingStyles" :="$attrs">
         <slot/>
         <div ref="popover-arrow" class="arrow" :style="{ left: middlewareData.arrow?.x == null ? undefined : `${middlewareData.arrow.x}px` }"/>
       </div>

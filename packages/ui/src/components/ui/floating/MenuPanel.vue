@@ -5,7 +5,7 @@ import { autoUpdate, flip, offset, shift, useFloating, type VirtualElement } fro
 import Icon from "@/components/ui/Icon.vue";
 import Kbd from "@/components/ui/Kbd.vue";
 import { useTeleportTarget } from "@/composables/useTeleportTarget";
-import type { MenuItem, MenuItems } from "@/types/menu";
+import type { MenuItem, MenuItems } from "@/types";
 
 const props = defineProps<{
   items: MenuItems;

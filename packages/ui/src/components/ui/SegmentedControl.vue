@@ -1,9 +1,8 @@
 <script setup lang="ts" generic="T extends string | number | boolean">
+import type { Option } from "@/types";
+
 defineProps<{
-  options: {
-    value: T;
-    label: string;
-  }[];
+  options: Option<T>[];
   disabled?: boolean;
 }>();
 
@@ -40,7 +39,10 @@ const model = defineModel<T>();
     height: 100%;
     display: flex;
     align-items: center;
+    justify-content: center;
+    flex: 1;
     color: var(--color-text-secondary);
+    text-align: center;
     border-radius: var(--border-radius-round);
     padding: 0 0.75rem;
     cursor: pointer;

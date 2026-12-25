@@ -10,6 +10,7 @@ withDefaults(defineProps<{
   autocomplete?: string;
   placeholder?: string;
   disabled?: boolean;
+  tabindex?: number;
 }>(), {
   type: "text",
   autocomplete: "off"
@@ -41,9 +42,10 @@ const inputEl = useTemplateRef("input");
       :min
       :max
       :step
-      :placeholder
       :autocomplete
+      :placeholder
       :disabled
+      :tabindex
       @keydown="emit('keydown', $event)"
       @blur="emit('blur', $event)"
     >

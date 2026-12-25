@@ -37,6 +37,7 @@ watch(() => props.duration, duration => countdown.start(duration / 1000), { imme
 
 <style scoped>
 .notification {
+  width: 16rem;
   min-width: 16rem;
   display: flex;
   gap: 0.5rem;
@@ -62,6 +63,7 @@ watch(() => props.duration, duration => countdown.start(duration / 1000), { imme
 
   .main {
     flex: 1;
+    overflow-wrap: anywhere;
 
     strong { font-size: 1.125rem; }
   }

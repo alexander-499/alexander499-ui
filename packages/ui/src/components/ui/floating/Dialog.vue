@@ -4,6 +4,7 @@ import Icon from "@/components/ui/Icon.vue";
 import { onBeforeMount, useId, useTemplateRef, watch } from "vue";
 import { registerUIComponent, useUIRegistration } from "@/composables/useUI";
 import { useTeleportTarget } from "@/composables/useTeleportTarget";
+import { toKebabCase } from "@/utils";
 
 defineOptions({
   inheritAttrs: false
@@ -38,7 +39,7 @@ useUIRegistration(registerUIComponent.dialog, props.id, {
 
 <template>
   <Teleport :to="teleportTarget">
-    <dialog ref="dialog" class="dialog" closedby="any" :aria-labelledby="titleId" :="$attrs" @close="open = false">
+    <dialog ref="dialog" class="dialog" :class="toKebabCase(id)" closedby="any" :aria-labelledby="titleId" :="$attrs" @close="open = false">
       <header>
         <h2 v-if="title" :id="titleId">{{ title }}</h2>
         <Button class="close-button" size="small" aria-label="Close dialog" @click="open = false">
@@ -54,7 +55,7 @@ useUIRegistration(registerUIComponent.dialog, props.id, {
 
 <style scoped>
 .dialog {
-  width: min(16rem, 100vw);
+  min-width: min(16rem, 100vw);
   max-height: 100dvh;
   display: none;
   background-color: var(--color-bg-secondary);
@@ -105,6 +106,11 @@ useUIRegistration(registerUIComponent.dialog, props.id, {
     }
   }
 
-  .main { padding-top: 0.75rem; }
+  .main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 0.75rem;
+  }
 }
 </style>

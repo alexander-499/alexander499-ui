@@ -1,11 +1,9 @@
 <script setup lang="ts" generic="T extends string | number | boolean">
 import { useId } from "vue";
+import type { Option } from "@/types";
 
 defineProps<{
-  options: {
-    value: T;
-    label: string;
-  }[];
+  options: Option<T>[];
   disabled?: boolean;
 }>();
 
@@ -39,11 +37,15 @@ const id = useId();
   flex-direction: column;
 
   label {
+    height: 1.5rem;
     display: flex;
     align-items: center;
     gap: 0.5rem;
     cursor: pointer;
     user-select: none;
+
+    &:hover .input input:not(:is(:checked, :disabled)) + span { background-color: var(--color-control-hover); }
+    &:active .input:has(input:not(:disabled)) span { scale: 0.9; }
 
     &:has(input:disabled) {
       color: var(--color-text-tertiary);
@@ -81,7 +83,7 @@ const id = useId();
         background-color: var(--color-control);
         border-radius: inherit;
         pointer-events: none;
-        transition: background-color 200ms;
+        transition: background-color 200ms, scale 200ms;
 
         span {
           height: 0.375rem;

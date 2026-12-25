@@ -15,12 +15,12 @@ export { default as TextField } from "@/components/ui/fields/TextField.vue";
 export { default as NumberField } from "@/components/ui/fields/NumberField.vue";
 export { default as SearchField } from "@/components/ui/fields/SearchField.vue";
 export { default as TokenField } from "@/components/ui/fields/TokenField.vue";
+export { default as OTPField } from "@/components/ui/fields/OTPField.vue";
 
 // Floating
 export { default as Dialog } from "@/components/ui/floating/Dialog.vue";
 export { default as Popover } from "@/components/ui/floating/Popover.vue";
 export { default as Menu } from "@/components/ui/floating/Menu.vue";
-export type { MenuItem, MenuSeparator, MenuItems, MenuSource, MenuAnchor } from "@/types/menu.ts";
 export { default as Notification } from "@/components/ui/floating/Notification.vue";
 export { default as NotificationGroup } from "@/components/ui/floating/NotificationGroup.vue";
 
@@ -28,5 +28,9 @@ export { default as NotificationGroup } from "@/components/ui/floating/Notificat
 export { useUI } from "@/composables/useUI";
 export { teleportTargetKey } from "@/composables/useTeleportTarget";
 
+// Types
+export type { Option, MenuItem, MenuSeparator, MenuItems, MenuSource, MenuAnchor } from "@/types";
+
+// CSS
 import "@/styles/reset.css";
 import "@/styles/variables.css";

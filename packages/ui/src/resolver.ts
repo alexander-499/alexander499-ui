@@ -17,6 +17,7 @@ const components = new Set([
   "NumberField",
   "SearchField",
   "TokenField",
+  "OTPField",
 
   "Dialog",
   "Popover"

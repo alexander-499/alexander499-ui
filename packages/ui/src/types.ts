@@ -1,5 +1,10 @@
 import type { IconType } from "@/components/ui/Icon.vue";
 
+export type Option<T extends string | number | boolean = string | number | boolean> = {
+  value: T;
+  label: string;
+};
+
 export type MenuItem = {
   label: string;
   disabled?: boolean;

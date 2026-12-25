@@ -2,7 +2,7 @@
 import { computed } from "vue";
 import MenuPanel from "@/components/ui/floating/MenuPanel.vue";
 import { activeMenu, menuController } from "@/composables/useUI";
-import { type MenuItem } from "@/types/menu";
+import { type MenuItem } from "@/types";
 
 const items = computed(() => activeMenu.value?.getItems() ?? []);
 
